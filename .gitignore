@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# env (NEVER commit the real CoinGecko key)
+.env
+.env.local
+.env.*.local
+
+# logs / misc
+*.log
+.DS_Store

@@ -1,0 +1,1 @@
+{"compilerOptions":{"baseUrl":".","paths":{"@/*":["./*"]}},"exclude":["node_modules"],"include":["next-env.d.ts","**/*.js",".next/types/**/*.ts"]}
