@@ -80,15 +80,15 @@ async function show(label, fn, summarize) {
 }
 
 const trim = (v, n = 300) => {
-  const s = JSON.stringify(v);
+  const s = JSON.stringify(v) ?? "";
   return s.length > n ? s.slice(0, n) + " …" : s;
 };
 
-await show("wallet balances", () => client.getWalletBalances(address), (d) => {
-  const items = d?.data ?? [];
-  return `items: ${Array.isArray(items) ? items.length : "?"} | sample: ${trim(Array.isArray(items) ? items[0] : d)}`;
+await show("wallet balances", () => client.getWalletBalances(address, { networks: "solana" }), (d) => {
+  const items = d?.data?.attributes?.balances ?? d?.data ?? [];
+  return `items: ${Array.isArray(items) ? items.length : "?"} | total_value_usd: ${d?.data?.attributes?.total_value_usd ?? "?"} | sample: ${trim(Array.isArray(items) ? items[0] : d)}`;
 });
-await show("wallet pnl", () => client.getWalletPnl(address), (d) => `sample: ${trim(d?.data ?? d)}`);
+await show("wallet pnl", () => client.getWalletPnl(address, { networks: "solana" }), (d) => `sample: ${trim(d?.data?.attributes ?? d)}`);
 await show("wallet transfers (solana)", () => client.getWalletTransfers(address), (d) => {
   const items = d?.data ?? [];
   return `items: ${Array.isArray(items) ? items.length : "?"} | sample: ${trim(Array.isArray(items) ? items[0] : d)}`;

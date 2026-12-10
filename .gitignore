@@ -13,3 +13,7 @@ out/
 # logs / misc
 *.log
 .DS_Store
+
+# runtime data (snapshots + brief archive, generated at runtime)
+data/briefs/
+data/snapshots/
