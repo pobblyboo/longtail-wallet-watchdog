@@ -27,7 +27,7 @@ track**. Submission closes 15 Dec 2026, 23:59 UTC.
 - [x] Public repo: https://github.com/pobblyboo/longtail-wallet-watchdog
 - [ ] Deploy to Vercel (needs Master's Vercel login) + live verification
       of the Analyst wallet endpoints from the deployment
-- [ ] Screenshots 2–4 (from the live demo)
+- [x] Screenshots 2–4 (from the live demo)
 - [ ] Demo video ≤ 3 min (slideshow + TTS)
 - [ ] Submit via the AI Agents track listing before 15 Dec 23:59 UTC
 
@@ -144,7 +144,24 @@ Set these environment variables in Vercel:
 
 ## Screenshots
 
-_To be added from the live Vercel demo (2–4 screenshots)._
+Captured during the live verification run on 11 Dec 2026 (production
+server, live CoinGecko data, template memo writer — Dahl was rate
+limited at the time).
+
+![Wallet brief — demo wallet 1 (u6PJ8D…Xq2w): $83,433 across 5,121 holdings](docs/screenshots/scan-wallet-1.png)
+
+_Wallet brief — demo wallet 1 (u6PJ8D…Xq2w): $83,433 across 5,121
+holdings._
+
+![Wallet brief — demo wallet 2 (28RWPC…iqdV): $10,725,430 across 172 holdings](docs/screenshots/scan-wallet-2.png)
+
+_Wallet brief — demo wallet 2 (28RWPC…iqdV): $10,725,430 across 172
+holdings (SOL $3,155,987, Fartcoin $1,780,959)._
+
+![Brief archive on the homepage — both demo-wallet briefs archived after the live scan](docs/screenshots/homepage-archive.png)
+
+_Brief archive on the homepage — both demo-wallet briefs archived after
+the live scan._
 
 ## License
 
